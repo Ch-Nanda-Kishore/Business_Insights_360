@@ -10,24 +10,26 @@ Live Dashboard - [Link](https://app.powerbi.com/view?r=eyJrIjoiN2QzNWVkNWEtMzkyM
 ## Problem statement
 
 
-- Hospitals generate large amounts of patient, admission, department, and resource data, which can be difficult to manage and analyze.
+- Excel-based reporting became insufficient as the business expanded.
 
-- Raw healthcare data may contain missing values, inconsistencies, and other data-quality issues.
+- Limited visibility into overall business performance.
 
-- MedTrack_DV cleans, transforms, and analyzes the data to monitor patient flow, department performance, resource utilization, and hospital performance.
+- Difficulty consolidating information across departments.
 
-- The results are presented through interactive PowerBI dashboards, providing a unified view of hospital operations.
+- Sales declines in certain markets.
+
+- Delayed and inefficient business decision-making.
 
 
 ## Ojective 
 
-- Integrate, clean, and transform hospital and patient datasets for reliable analysis.
+- Enable quick business insights across different markets.
 
-- Develop KPIs and insights for patient flow, hospital performance, department efficiency, and resource utilization.
+- Support data-driven decision-making.
 
-- Build four interactive PowerBI dashboards covering the major hospital operational areas.
+- Provide a centralized view of business performance.
 
-- Provide a unified analytical solution through a single PowerBI workbook to support data-driven decision-making.
+- Help stakeholders start their day with meaningful business analysis.
 
 ## Data Model
 
@@ -46,31 +48,65 @@ Live Dashboard - [Link](https://app.powerbi.com/view?r=eyJrIjoiN2QzNWVkNWEtMzkyM
 
 
 
-## Key Business Insights – AtliQ Grands
+## Key Business Insights – AtliQ Hardware
 
 
-#### **1. Hospital Performance & Mortality**
+### Overall Business Performance
 
-Three hospitals experienced KPI declines, with mortality rates increasing by an average of **10%**. Hospital **H008** recorded the highest increase, alongside declining departmental performance.
+- Net Sales: $4,968.5M
 
-#### **2. Resource Utilization**
+- Gross Margin: 37.83%
 
-Resource utilization stood at just **72.19% over five years**, with more than **4 million resources remaining unused**. This highlights significant opportunities to improve resource allocation.
+- Net Profit Margin: -11.64%
 
-#### **3. Patient Journey & LOS**
+- Forecast Accuracy: 85.4%
 
-Average departmental Length of Stay (LOS) was **112 hours (approximately 5 days)**. Most patient transitions occurred between departments and home, indicating a generally consistent patient discharge flow.
+- Absolute Error: 14.64%
 
-#### **4. Departmental Efficiency**
+### Important Findings
 
-Overall departmental efficiency declined by **39%**, while individual departments dropped by an average of **6%**. Resource idling may be one of the contributing factors.
+### Market Performance
 
-#### **5. Overall Hospital Performance**
+India generated approximately $1,271M in Net Sales.
 
-Most hospitals maintained relatively stable KPI performance over five years, with minor fluctuations. However, excess resource availability presents opportunities to improve operational efficiency.
+Despite high revenue, India reported negative net profitability.
+
+### Product Performance
+
+AtliQ HOME All-in-One Gen 1 was identified as a leading product by Net Sales.
+
+Its Gross Margin was approximately 38.04%.
+
+### Customer Performance
+
+Amazon generated approximately $675.1M in Net Sales.
+
+Its Gross Margin was 36.76%.
+
+### Forecasting Performance
+
+Neptune showed a reported forecast accuracy concern of -21.1%.
+
+The Storage segment had forecast accuracy of approximately 80.7%.
 
 
 
+## Business Recommendations
+
+### Improve profitability:
+Review operating expenses and cost structures to improve Net Profit Margin.
+
+### Optimize market performance:
+Investigate the reasons behind losses in high-revenue markets, particularly India.
+
+### Strengthen product strategies: 
+Continue supporting profitable products while reviewing underperforming products.
+
+### Improve customer profitability:
+Review customer-specific pricing, discounts, and servicing costs.
+
+### Enhance demand forecasting: 
+Investigate forecasting errors in underperforming customers and product segments.
 
 
 
