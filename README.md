@@ -4,7 +4,7 @@ This project is done as part of the Codebasics learnings .
 
 Challenge details - [Link](https://youtu.be/hhZ62IlTxYs?list=PLeo1K3hjS3uva8pk1FI3iK9kCOKQdz1I9&t=233)
 
-Live Dashboard - [Link](https://app.powerbi.com/view?r=eyJrIjoiNjg3YjhiYzEtNzUzNy00YTM4LWEyNTAtNDIzOTI4OWRlODEzIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)
+Live Dashboard - [Link](https://app.powerbi.com/view?r=eyJrIjoiN2QzNWVkNWEtMzkyMi00MzdiLThmYzctOTExNzg2MzU0NzY0IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)
 
 
 ## Problem statement
