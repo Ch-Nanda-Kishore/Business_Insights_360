@@ -1,12 +1,11 @@
-# Hospital performance intelligence system for operational and patient care analysis 
+# BUSINESS INSIGHTS 360 - AtliQ Hardware 
 
-This project is done as part of the Infosys_springboot Internship .
+This project is done as part of the Codebasics learnings .
 
-Challenge details - [Link](https://drive.google.com/file/d/1tZz18PjYEBlzxa-EnTrgArrVOx0Lkcub/view?usp=drive_link)
+Challenge details - [Link](https://youtu.be/hhZ62IlTxYs?list=PLeo1K3hjS3uva8pk1FI3iK9kCOKQdz1I9&t=233)
 
 Live Dashboard - [Link](https://app.powerbi.com/view?r=eyJrIjoiNjg3YjhiYzEtNzUzNy00YTM4LWEyNTAtNDIzOTI4OWRlODEzIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)
 
-Presentation - [Link](https://lnkd.in/p/gZnrpJU8)
 
 ## Problem statement
 
