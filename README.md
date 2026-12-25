@@ -67,25 +67,25 @@ Live Dashboard - [Link](https://app.powerbi.com/view?r=eyJrIjoiN2QzNWVkNWEtMzkyM
 
 ### Important Findings
 
-### 1.Market Performance
+### 1. Market Performance
 
 - India generated approximately $1,271M in Net Sales.
 
 - Despite high revenue, India reported negative net profitability.
 
-### 2.Product Performance
+### 2. Product Performance
 
 - AtliQ HOME All-in-One Gen 1 was identified as a leading product by Net Sales.
 
 - Its Gross Margin was approximately 38.04%.
 
-### 3.Customer Performance
+### 3. Customer Performance
 
 - Amazon generated approximately $675.1M in Net Sales.
 
 - Its Gross Margin was 36.76%.
 
-### 4.Forecasting Performance
+### 4. Forecasting Performance
 
 - Neptune showed a reported forecast accuracy concern of -21.1%.
 
@@ -96,19 +96,19 @@ Live Dashboard - [Link](https://app.powerbi.com/view?r=eyJrIjoiN2QzNWVkNWEtMzkyM
 
 ## Business Recommendations
 
-### 1.Improve profitability:
+### 1. Improve profitability:
 - Review operating expenses and cost structures to improve Net Profit Margin.
 
-### 2.ptimize market performance:
+### 2. Optimize market performance:
 - Inestigate the reasons behind losses in high-revenue markets, particularly India.
 
-### 3.Strengthen product strategies: 
+### 3. Strengthen product strategies: 
 - Continue supporting profitable products while reviewing underperforming products.
 
-### 4.Improve customer profitability:
+### 4. Improve customer profitability:
 - Review customer-specific pricing, discounts, and servicing costs.
 
-### 5.Enhance demand forecasting: 
+### 5. Enhance demand forecasting: 
 - Investigate forecasting errors in underperforming customers and product segments.
 
 
