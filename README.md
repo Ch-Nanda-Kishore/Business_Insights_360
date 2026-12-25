@@ -33,17 +33,19 @@ Live Dashboard - [Link](https://app.powerbi.com/view?r=eyJrIjoiN2QzNWVkNWEtMzkyM
 
 ## Data Model
 
-<img src="Support_files/HM_data_model.png" width="800">
-
+<img src="Data files/Supportfiles/B360d1.png" width="800">
+<img src="Data files/Supportfiles/B360d2.png" width="800">
+<img src="Data files/Supportfiles/B360d3.png" width="800">
 
 ## Dashboard Design
 
 
-<img src="Support_files/image1.png" width="800">
-<img src="Support_files/image2.png" width="800">
-<img src="Support_files/image3.png" width="800">
-<img src="Support_files/image4.png" width="800">
-<img src="Support_files/image5.png" width="800">
+<img src="Data files/Supportfiles/B360i1.png" width="800">
+<img src="Data files/Supportfiles/B360i2.png" width="800">
+<img src="Data files/Supportfiles/B360i3.png" width="800">
+<img src="Data files/Supportfiles/B360i4.png" width="800">
+<img src="Data files/Supportfiles/B360i5.png" width="800">
+<img src="Data files/Supportfiles/B360i6.png" width="800">
 
 
 
@@ -65,48 +67,49 @@ Live Dashboard - [Link](https://app.powerbi.com/view?r=eyJrIjoiN2QzNWVkNWEtMzkyM
 
 ### Important Findings
 
-### Market Performance
+### 1.Market Performance
 
-India generated approximately $1,271M in Net Sales.
+- India generated approximately $1,271M in Net Sales.
 
-Despite high revenue, India reported negative net profitability.
+- Despite high revenue, India reported negative net profitability.
 
-### Product Performance
+### 2.Product Performance
 
-AtliQ HOME All-in-One Gen 1 was identified as a leading product by Net Sales.
+- AtliQ HOME All-in-One Gen 1 was identified as a leading product by Net Sales.
 
-Its Gross Margin was approximately 38.04%.
+- Its Gross Margin was approximately 38.04%.
 
-### Customer Performance
+### 3.Customer Performance
 
-Amazon generated approximately $675.1M in Net Sales.
+- Amazon generated approximately $675.1M in Net Sales.
 
-Its Gross Margin was 36.76%.
+- Its Gross Margin was 36.76%.
 
-### Forecasting Performance
+### 4.Forecasting Performance
 
-Neptune showed a reported forecast accuracy concern of -21.1%.
+- Neptune showed a reported forecast accuracy concern of -21.1%.
 
-The Storage segment had forecast accuracy of approximately 80.7%.
+- The Storage segment had forecast accuracy of approximately 80.7%.
+
 
 
 
 ## Business Recommendations
 
-### Improve profitability:
-Review operating expenses and cost structures to improve Net Profit Margin.
+### 1.Improve profitability:
+- Review operating expenses and cost structures to improve Net Profit Margin.
 
-### Optimize market performance:
-Investigate the reasons behind losses in high-revenue markets, particularly India.
+### 2.ptimize market performance:
+- Inestigate the reasons behind losses in high-revenue markets, particularly India.
 
-### Strengthen product strategies: 
-Continue supporting profitable products while reviewing underperforming products.
+### 3.Strengthen product strategies: 
+- Continue supporting profitable products while reviewing underperforming products.
 
-### Improve customer profitability:
-Review customer-specific pricing, discounts, and servicing costs.
+### 4.Improve customer profitability:
+- Review customer-specific pricing, discounts, and servicing costs.
 
-### Enhance demand forecasting: 
-Investigate forecasting errors in underperforming customers and product segments.
+### 5.Enhance demand forecasting: 
+- Investigate forecasting errors in underperforming customers and product segments.
 
 
 
